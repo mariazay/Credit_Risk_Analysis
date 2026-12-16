@@ -1,0 +1,9 @@
+variable,variable_type,test,statistic,degrees_of_freedom,p_value,effect_size,effect_measure,significant,effect_interpretation,p_value_holm,significant_holm
+balance,Numerical,Mann-Whitney U,1570342.0,NaN,6.44552788085691e-55,0.7004318372792087,Rank-biserial correlation,True,Strong,5.156422304685528e-54,True
+debt_category,Categorical,Chi-square,87.43028135412649,3.0,7.805691955473369e-19,0.08850339465190075,Cramér's V,True,Very small,5.463984368831358e-18,True
+loan,Categorical,Chi-square,63.36149932824702,1.0,1.7204807235046199e-15,0.07534279264015456,Cramér's V,True,Very small,1.0322884341027719e-14,True
+job,Categorical,Chi-square,30.95897743096264,11.0,0.0011181856351128673,0.05266502500269557,Cramér's V,True,Very small,0.005590928175564337,True
+marital,Categorical,Chi-square,4.352542948996227,2.0,0.1134637955938483,0.019751396897277018,Cramér's V,False,Very small,0.4538551823753932,False
+housing,Categorical,Chi-square,1.1931324148902296,1.0,0.2746986205100015,0.010338875682365144,Cramér's V,False,Very small,0.8240958615300045,False
+education,Categorical,Chi-square,3.1952215917971687,3.0,0.36249408232623337,0.016924494413208667,Cramér's V,False,Very small,0.8240958615300045,False
+age,Numerical,Mann-Whitney U,946826.5,NaN,0.5593010301262851,0.026196654007560882,Rank-biserial correlation,False,Negligible,0.8240958615300045,False

@@ -1,0 +1,5 @@
+expenditure_exceeded_income,household_debt_payment_delays,Count,Combination,Percentage,Valid N
+0,0,5791,Neither indicator,75.07,7714
+1,0,1247,Expenditure exceeded income only,16.17,7714
+0,1,174,Delayed debt payments only,2.26,7714
+1,1,502,Both indicators,6.51,7714

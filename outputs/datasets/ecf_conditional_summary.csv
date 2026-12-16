@@ -1,0 +1,8 @@
+question_block,variable,applicable_respondents,valid_responses,missing_among_applicable,response_rate_pct
+Bank debt payment delays,bank_debt_payment_delays,677,675,2,99.7
+Coping strategies,used_authorised_overdraft,1752,1732,20,98.86
+Coping strategies,used_credit_card_cash_advance,1752,1732,20,98.86
+Coping strategies,applied_for_personal_loan,1752,1732,20,98.86
+Coping strategies,applied_for_informal_loan,1752,1732,20,98.86
+Coping strategies,used_unauthorised_overdraft,1752,1733,19,98.92
+Coping strategies,paid_bills_late_or_not_at_all,1752,1732,20,98.86

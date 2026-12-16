@@ -1,0 +1,5 @@
+Debt Category,Count,Percentage,Valid N,Missing N
+No Debt,4096,55.93,7324,440
+Mortgage Only,1639,22.38,7324,440
+Personal Loan Only,903,12.33,7324,440
+Mortgage + Personal Loan,686,9.37,7324,440
